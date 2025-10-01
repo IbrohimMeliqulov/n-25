@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+</head>
+<body>
+    <div class="main">
+        <div>
+            <h2 class="h3">Expense Tracker</h2>
+            <p>Track your expenses</p>
+            <input class="search_bar" type="text" placeholder="Search expenses...">
+            
+            <p class="no_expense">No expenses yet. Add your first expense to get started.</p>
+
+            <button class="button_element">+ Add Expense</button>
+
+            <form action="" class="expense_form hidden">
+                <label for="date_input">Date</label>
+                <input type="date" name="date" id="date_input" placeholder="date" required>
+                
+                <label for="amount_input">Amount</label>
+                <input type="number" name="amount" id="amount_input" placeholder="$ 0.00" required>
+                
+                <label for="selection_input">Category</label>
+                <select name="category" id="selection_input" required>
+                    <option value="">Select a category</option>
+                    <option value="food">Food</option>
+                    <option value="transportation">Transportation</option>
+                    <option value="housing">Housing</option>
+                    <option value="entertainment">Entertainment</option>
+                    <option value="utilities">Utilities</option>
+                    <option value="healthcare">Healthcare</option>
+                    <option value="shopping">Shopping</option>
+                    <option value="other">Other</option>
+                </select>
+                
+                <label for="description_input">Description</label>
+                <input type="text" name="description" id="description_input" placeholder="Lunch,groceries,etc." required>
+                
+                <button class="cancel_button" type="button">Cancel</button>
+                <button class="save_button" type="submit">Save Expense</button>
+            </form>
+        </div>
+        <div class="expense_wrapper">hi</div>
+    </div>
+    
+    <script src="./index.js"></script>
+</body>
+</html>
