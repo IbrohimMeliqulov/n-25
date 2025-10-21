@@ -1,0 +1,10 @@
+{
+  "dependencies": {
+    "express": "^5.1.0",
+    "mongoose": "^8.19.2"
+  },"type": "module",
+  "scripts": {
+    "start": "node app.js",
+    "dev":"node --watch app.js"
+  }
+}
