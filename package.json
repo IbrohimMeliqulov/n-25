@@ -1,0 +1,11 @@
+{
+  "dependencies": {
+    "express": "^5.1.0",
+    "pg": "^8.16.3"
+  },
+  "scripts": {
+    "start": "node app.js ",
+    "dev": "nodemon --watch app.js"
+  },
+  "type": "module"
+}
